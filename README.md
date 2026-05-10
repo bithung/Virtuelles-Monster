@@ -1,5 +1,7 @@
 # Virtuelles Monster
 
+<img width="561" height="630" alt="image" src="https://github.com/user-attachments/assets/1b094cac-e86f-4339-8570-79abf00923e3" />
+
 Ein kleines Virtual-Pet-Spiel, entwickelt mit C# und WPF.
 
 ## Funktionen
